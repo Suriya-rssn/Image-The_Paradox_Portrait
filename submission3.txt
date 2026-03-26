@@ -1,0 +1,6 @@
+{
+  "prompt": "A hyper-realistic, highly detailed photograph of a massive, ancient brass weighing scale resting on a polished concrete pedestal. On the left plate is a transparent glass cube containing a visibly chaotic, swirling vortex of jagged rocks and dust. On the right plate is a perfectly smooth, featureless, matte black opaque cube that absorbs all light. The uncanny contradiction: The scale is violently tipped downward on the side of the black cube, carrying so much impossible gravitational weight that it is physically cracking the thick concrete pedestal beneath it. Meanwhile, the glass cube with the visible rock storm floats effortlessly upward, seemingly weightless. Cinematic dramatic lighting, surreal physics, stark contrast.",
+  "model": "Adobe Firefly Image 3",
+  "paradox": "The Ellsberg Paradox",
+  "visual_logic": "Identical volumes are weighed. The known risk (visible turbulence) floats, while the unknown risk (featureless void) crushes the scale down with heavy mass. The image literalizes ambiguity aversion by giving the unknown a physical burden."
+}
